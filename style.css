@@ -1,0 +1,639 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    font-family: "Quicksand", sans-serif;
+}
+
+li a {
+    font-weight: bold;
+    font-size: 0.75em;
+    color: #000000;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+    background-color: #edebf0;
+    margin-bottom: 1rem;
+}
+
+nav {
+    margin-right: 0.75rem;
+}
+
+.nav-links {
+    list-style: none;
+    background-color: #edebf0;
+}
+
+.nav-links li {
+    display: inline-block;
+    padding: 10px 10px;
+    background-color: #edebf0;
+}
+
+.nav-links li a {
+    transition: all 0.3s ease 0s;
+    background-color: #edebf0;
+}
+
+.nav-links li a:hover {
+    cursor: pointer;
+}
+
+.logo {
+    margin-left: 10px;
+    border: 2px solid #000000;
+    border-radius: 30px;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 0.5rem;
+}
+
+#home {
+    height: 450px;
+    margin-top: 30px;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    height: 250px;
+}
+
+.profile img {
+    height: 220px;
+    width: 200px;
+    border-radius: 50%;
+    border: 2px solid #000000;
+}
+
+.text-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+#welcome {
+    font-size: 2.5em;
+    padding-bottom: 0.5rem;
+}
+
+.text-box h1 {
+    font-size: 1.5em;
+    padding-bottom: 0.5rem;
+}
+
+#name {
+    font-family: "Brush Script MT", cursive;
+    font-size: 1.5em;
+}
+
+.text-box p {
+    line-height: 20px;
+    font-style: italic;
+    font-size: 1em;
+}
+
+#about {
+    height: 650px;
+    margin: 20px 0px 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #edebf0;
+}
+
+.info-container {
+    width: 400px;
+    margin: 10px;
+    padding-left: 10px; 
+    text-align: center;
+    background-color: #edebf0;
+}
+
+.info-container h2 {
+    font-size: 2em;
+    background-color: #edebf0;
+}
+
+.info-container p {
+    font-size: 0.75em;
+    margin-bottom: 10px;
+    background-color: #edebf0;
+}
+
+.img-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #edebf0;
+    margin-top: 100px;
+}
+
+.img-container img {
+    height: 130px;
+    width: 130px;
+    margin: 10px;
+    border: 2px solid #000000;
+}
+
+.buttons {
+    display: none;
+}
+
+#projects {
+    text-align: center;
+}
+
+#projects h2 {
+    margin-top: 10px;
+    font-size: 2em;
+}
+
+#projects h5 {
+    margin-top: 10px;
+    padding: 0 10px;
+}
+
+.project-container {
+    margin: 10px 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.project {
+    padding: 2rem;
+    margin: 5px;
+    height: 150px;
+    width: 150px;
+    background-color: #edebf0;
+    border-radius: 50%;
+    font-weight: bold;
+    text-align: center;
+}
+
+.weather {
+    opacity: 0.5;
+}
+
+.project a {
+    text-decoration: none;
+    background-color: #edebf0;
+    color: #000000;
+}
+
+.project:hover {
+    cursor: pointer;
+}
+
+.contact {
+    height: 350px;
+    background-color: #edebf0;
+}
+
+.contact h2 {
+    font-size: 2em;
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 10px;
+    background-color: #edebf0;
+}
+
+.contact h5 {
+    text-align: center;
+    margin: 5px;
+    background-color: #edebf0;
+}
+
+.cont-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 250px;
+    background-color: #edebf0;
+}
+
+.map {
+    display: none;
+}
+
+.icons {
+    display: inline-block;
+    background-color: #edebf0;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    background-color: #edebf0;
+}
+
+.icon a {
+    margin: 5px;
+    background-color: #edebf0;
+}
+
+.icon i {
+    background-color: #edebf0;
+    font-size: 2em;
+}
+
+.icon p {
+    font-size: 1em;
+    margin-left: 10px;
+    background-color: #edebf0;
+}
+
+footer {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    background-color: #000000;
+}
+
+footer a {
+    text-decoration: none;
+    background-color: #000000;
+    color: #ffffff;
+    margin-left: 10px;
+}
+
+footer p {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #000000;
+}
+
+.hidden {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateX(-100%);
+    transition: all 2s;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+}
+
+/*MEIDA QUERIES*/
+
+@media (min-width: 768px) {
+    header {
+        height: 85px;
+    }
+
+    li a {
+        font-size: 1.5em;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .profile img {
+        height: 240px;
+        width: 240px;
+    }
+
+    #about {
+        height: 600px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .info-container {
+        height: 560px;
+        margin-right: 100px
+    }
+
+    .info-container h2 {
+        font-size: 2.5em;
+        margin-top: 0px;
+    }
+
+    .info-container p {
+        font-size: 1em;
+        margin-bottom: 5px;
+    }
+
+    .img-container {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+        margin-right: 50px;
+    }
+
+    .img-container img {
+        height: 180px;
+        width: 180px;
+        margin: 5px;
+        border: 2px solid #000000;
+    }
+
+    #projects h2 {
+        font-size: 2.5em;
+    }
+
+    #projects h5 {
+        font-size: 1.25em;
+    }
+
+    .project {
+        padding: 2rem;
+        margin: 20px;
+        height: 185px;
+        width: 185px;
+        font-size: 1.5em;
+    }
+
+    .contact {
+        height: 375px;
+    }
+
+    .contact h2 {
+        font-size: 2.5em;
+        padding-top: 20px;
+    }
+
+    .contact h5 {
+        padding: 5px;
+        font-size: 1em;
+    }
+
+    .cont-container {
+        display: flex;
+        align-items: center;
+        height: 250px;
+        background-color: #edebf0;
+    }
+
+    .map {
+        display: flex;
+        height: 200px;
+        width: 200px;
+        margin-right: 120px;
+    }
+
+    .icons {
+        display: inline-block;
+        background-color: #edebf0;
+    }
+
+    .icon {
+        display: flex;
+        align-items: center;
+        margin: 10px;
+        background-color: #edebf0;
+    }
+
+    .icon a {
+        margin: 5px;
+        background-color: #edebf0;
+    }
+
+    .icon i {
+        background-color: #edebf0;
+        font-size: 2em;
+    }
+
+    .icon p {
+        font-size: 1em;
+        margin-left: 10px;
+        background-color: #edebf0;
+    }
+}
+
+@media (min-width: 1024px) {
+    header {
+        padding: 20px 10px;
+        height: 150px;
+        background-color: #edebf0;
+        margin-bottom: 15px;
+    }
+
+    li a {
+        font-size: 1.5em;
+    }
+
+    .nav-links li a:hover {
+        cursor: pointer;
+        font-size: 30px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 100px;
+    }
+
+    #home {
+        height: 600px;
+        margin-top: 50px;
+    }
+
+    .profile img {
+        height: 320px;
+        width: 300px;
+    }
+
+    #welcome {
+        font-size: 3em;
+        margin: 1.5em 0 0.5rem 0;
+    }
+
+    .text-box h1 {
+        font-size: 2em;
+        padding-bottom: 0.5rem;
+    }
+
+    .text-box p {
+        font-size: 1.5em;
+        padding: 0.25em;
+    }
+
+    #about {
+        display: flex;
+        height: 685px;
+        margin-top: 20px;
+        align-items: center;
+        background-color: #edebf0;
+    }
+
+    .img-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 604px;
+        margin: 30px;
+    }
+
+    .img-container img {
+        height: 500px;
+        width: 500px;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+        background-color: #edebf0;
+    }
+
+    .buttons button {
+        height: 10px;
+        width: 10px;
+        margin: 5px;
+        border-radius: 50%;
+        color: #000000;
+        background-color: #000000;
+        transition: all 0.3s ease 0s;
+    }
+
+    .buttons button:hover {
+        cursor: pointer;
+        height: 15px;
+        width: 15px;
+        background-color: #edebf0;
+    }
+
+    .info-container {
+        height: 604px;
+        width: 600px;
+        margin: 30px 100px 20px 0;
+        background-color: #edebf0;
+    }
+
+    .info-container h2 {
+        font-size: 3em;
+        background-color: #edebf0;
+    }
+
+    .info-container p {
+        font-size: 1.35em;
+        background-color: #edebf0;
+    }
+
+    #img-2 {
+        display: none;
+        height: 500px;
+        width: 500px;
+    }
+
+    #img-3 {
+        display: none;
+        height: 500px;
+        width: 500px;
+    }
+
+    #projects h2 {
+        font-size: 3em;
+        margin-top: 10px;
+    }
+
+    #projects h5 {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+
+    .project-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        width: 700px;
+        margin: 20px auto;
+    }
+
+    .project {
+        padding: 2em;
+        margin: 20px;
+        height: 250px;
+        width: 250px;
+        font-size: 1.5em;
+    }
+
+    .project:hover{
+        cursor: pointer;
+        height: 300px;
+        width: 300px;
+    }
+
+    .contact {
+        height: 600px;
+    }
+
+    .contact h2 {
+        font-size: 3em;
+        padding-top: 20px;
+    }
+
+    .contact h5 {
+        padding: 5px;
+        font-size: 1.5em;
+    }
+
+    .cont-container {
+        display: flex;
+        align-items: center;
+        height: 400px;
+        background-color: #edebf0;
+    }
+
+    .icon {
+        margin: 26px;
+    }
+
+    .icon a {
+        margin: 10px;
+    }
+
+    .icon i {
+        font-size: 2.8em;
+    }
+
+    .icon p {
+        font-size: 1.115em;
+        margin-left: 10px;
+        background-color: #edebf0;
+    }
+
+    .map {
+        height: 300px;
+        width: 450px;
+        margin-right: 50px;
+    }
+
+    .map img {
+        height: 300px;
+        width: 450px;
+        border-radius: 10px;
+        border: 1px solid #000000;
+    }
+
+    footer {
+        height: 50px;
+    }
+
+    footer p {
+        font-size: 1em;
+        font-weight: bold;
+    }
+}
